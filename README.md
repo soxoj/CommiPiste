@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="318" height="322" alt="CommiPiste logo" src="https://github.com/user-attachments/assets/8c0ff846-17cd-483a-8e80-330c2af82b04" />
+<img width="318" height="322" alt="CommiPiste logo" src="https://i.imgur.com/3fPWlC7.png" />
 
 Find the **exact version and CVEs of open-source web software** just from the static files.
 <br> _Idea by paranoid android_.
